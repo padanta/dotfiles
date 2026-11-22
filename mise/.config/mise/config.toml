@@ -1,0 +1,6 @@
+[tools]
+go = "latest"
+gradle = "latest"
+java = "25"
+node = "20"
+python = "3.12"

@@ -1,0 +1,46 @@
+#+TITLE: =/Users/<username>/dotfiles=
+#+AUTHOR: Muhammad Padanta
+#+DESCRIPTION: Personal dotfiles for macOS development environment
+
+* Introduction
+My personal dotfiles for macOS, managed with =GNU Stow= for easy symlinking and organization. This setup provides a clean, modular approach to managing various development tool configurations.
+
+* Prerequisites
+Before setting up these dotfiles, ensure you have:
+- macOS
+- Homebrew installed
+- Git
+- =GNU Stow=
+
+Install basic requirements:
+#+BEGIN_SRC bash
+# Install Homebrew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install GNU Stow
+brew install stow
+#+END_SRC
+
+* Installation
+Clone and set up the dotfiles:
+#+BEGIN_SRC bash
+# Clone the repository
+git clone https://github.com/muhammadpadanta/dotfiles.git ~/dotfiles
+
+# Navigate to dotfiles directory
+cd ~/dotfiles
+
+# Install Homebrew packages
+brew bundle
+
+# Create symlinks using stow
+stow */  # Install all configs
+# Or install individually:
+# stow nvim
+# stow fish
+# etc.
+#+END_SRC
+
+* Credits
+Thanks to the open source community and various dotfile repositories that inspired this configuration.
+#+END_SRC

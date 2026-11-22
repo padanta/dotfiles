@@ -1,0 +1,24 @@
+{
+  // Place your snippets for javascript here. Each snippet is defined under a snippet name and has a prefix, body and
+  // description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+  // $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the
+  // same ids are connected.
+
+  "Console Log": {
+    "prefix": "clg",
+    "body": ["console.log($1);", "$0"],
+    "description": "Log output to console"
+  },
+
+  "Arrow Function": {
+    "prefix": "afn",
+    "body": ["const ${1:functionName} = (${2:params}) => {", "\t$0", "};"],
+    "description": "Create an arrow function"
+  },
+
+  "Function": {
+    "prefix": "fn",
+    "body": ["function ${1:functionName}(${2:params}) {", "\t$0", "}"],
+    "description": "Create a function"
+  }
+}
