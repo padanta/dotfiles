@@ -2,5 +2,6 @@
 go = "latest"
 gradle = "latest"
 java = "25"
+maven = "latest"
 node = "20"
 python = "3.12"
